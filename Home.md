@@ -1,7 +1,6 @@
 # Welcome to the BU-EC463-Miniproject wiki!
 This project was made by
-Hok Yin Shum hyshum@bu.edu
-Roberto Garcia Plata robertgp@bu.edu
+Hok Yin Shum hyshum@bu.edu and Roberto Garcia Plata robertgp@bu.edu
 
 ## Project Description
 This project’s goal is to build a secure web app that requires user authentication, and will display data from a sensor in a table and plot the information. The sensor was not developed, however, the data was simulated to make it as real as possible. In doing so, the team demonstrated the ability to practice Agile development by splitting the workload using Github as a tool to do so. The project also required to use cloud services, such as Firebase, practicing service APIs to do the authentication, and usage of database basic skills. Lastly, the device was verified by running different tests on it which will be described in this report. It is important to note that the UI was left as it is due to the time constraint to finish this project.
