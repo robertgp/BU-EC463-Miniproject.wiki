@@ -13,6 +13,66 @@ test.html
     </div>`.
 The data are displayed from 12am - 5am by calling the displayChart() function in index2.js with the temperature and humidity passed into the function as two arrays as parameter after they are fetched from the firebase database. The datasets can also be viewed individually thanks to the framework we use for making the dynamic content possible.
 
+### displayChart function below:
+
+`function displayChart(t,h){
+		var MONTHS = ['12am','1am','2am','3am','4am','5am'];
+		var config = {
+			type: 'line',
+			data: {
+				labels: ['12am','1am','2am','3am','4am','5am'],
+				datasets: [{
+					label: 'Temperature Probe 1',
+					backgroundColor: window.chartColors.red,
+					borderColor: window.chartColors.red,
+					data: [0,0,0,0,0,0],
+					fill: false,
+				}, {
+					label: 'Humidity Probe 1',
+					fill: false,
+					backgroundColor: window.chartColors.blue,
+					borderColor: window.chartColors.blue,
+					data: [0,0,0,0,0,0],
+				}]
+			},
+			options: {
+				responsive: true,
+				title: {
+					display: true,
+					text: 'Temperature and Hudmity From 12am - 5am'
+				},
+				tooltips: {
+					mode: 'index',
+					intersect: false,
+				},
+				hover: {
+					mode: 'nearest',
+					intersect: true
+				},
+				scales: {
+					xAxes: [{
+						display: true,
+						scaleLabel: {
+							display: true,
+							labelString: 'Time'
+						}
+					}],
+					yAxes: [{
+						display: true,
+						scaleLabel: {
+							display: true,
+							labelString: 'Temperature(C)/Humidity(%)'
+						}
+					}]
+				}
+			}
+        };
+    
+    config.data.datasets[0].data = t;
+    config.data.datasets[1].data = h;
+    var ctx = document.getElementById('canvas').getContext('2d');
+	window.myLine = new Chart(ctx, config);
+};`
 # Testing and verification: 
 # Individual contribution:
 
