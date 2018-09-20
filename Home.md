@@ -19,7 +19,7 @@ Firebase naturally helps developers with the authentication process. It has many
 ## Database and table design
 Just as with the authentication, the database was also handled through Firebase. Firebase allows to have both a private and public database. In this case since the security of the database is not a key part of the project, it was decided to leave it as a public database that anyone can read and write to. The way it was structured is by having a Users field under which all users would be stored. Every user would have six measurements of temperature and humidity. The following images show how the database is structured in Firebase:
 
-![](https://drive.google.com/drive/folders/1gkXedWa30LwMKWLEz7O3BKSjp3e0V0tn)
+https://drive.google.com/drive/folders/1gkXedWa30LwMKWLEz7O3BKSjp3e0V0tn
 
 ## Application: 
 ### Technologies
