@@ -1,4 +1,4 @@
-Welcome to the BU-EC463-Miniproject wiki!
+#Welcome to the BU-EC463-Miniproject wiki!
 This project was made by
 Hok Yin Shum hyshum@bu.edu
 Roberto Garcia Plata robertgp@bu.edu
