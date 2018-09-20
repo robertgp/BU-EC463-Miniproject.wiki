@@ -16,5 +16,6 @@ The data are displayed from 12am - 5am by calling the displayChart() function in
 # Testing and verification: 
 # Individual contribution:
 
-## Hok Yin Shum: Installed Node.js and Npm package for Chart.js, Data Visualization and Database Design
+## Hok Yin Shum 
+### Installed Node.js and Npm package for Chart.js, Data Visualization and Database Design
 Originally, we were going to work with the MEAN Stack and I have followed a tutorial online to complete a working authentication app using JWT. However, we decided to use the Firebase and we didn't need Angular, MongoDB, Express anymore. This time, I am respobsible for doing the data visualization. I decided to use the chart.js library and learnt how to retreive, parse and visualize the data in the line chart. I also decided to use NoSql database because this project is simple. We created a collection of users and include each datapoints for them as a key value pair. We were going to create an object for each probe but we encountered problems in the process of retreive data from Firebase. So we simply stored them as key-value pairs within the User.  
